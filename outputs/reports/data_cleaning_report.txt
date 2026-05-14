@@ -1,0 +1,15 @@
+DATA CLEANING REPORT
+========================================
+
+Final Dataset Shape: (715863, 9)
+
+Columns:
+- Invoice
+- StockCode
+- Description
+- Quantity
+- InvoiceDate
+- Price
+- Customer ID
+- Country
+- TotalPrice
