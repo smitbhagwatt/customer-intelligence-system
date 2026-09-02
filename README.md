@@ -185,7 +185,7 @@ customer-intelligence-system/
 * Customer spending distribution
 * Purchase frequency distribution
 * Elbow method graph
-* Customer segmentation scatter plot
+* Customer segmentation scatter plot.
 
 # Future Improvements
 Potential future upgrades include:
@@ -193,7 +193,7 @@ Potential future upgrades include:
 * Customer churn prediction
 * Customer Lifetime Value (CLV) analysis
 * AI-powered recommendation engine
-* Real-time analytics dashboard deployment
+* Real-time analytics dashboard deployment.
 
 # Installation
 
@@ -220,4 +220,4 @@ python src/preprocessing/data_cleaning.py
 # Author
 Smit Bhagwat
 Student | Data Analytics & AIML Enthusiast
-Focused on building AI-powered analytics systems, machine learning projects, and data-driven busines
+Focused on building AI-powered analytics systems, machine learning projects, and data-driven busines.
